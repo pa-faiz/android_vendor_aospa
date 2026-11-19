@@ -227,6 +227,7 @@ if [ -d "$DIR_ROOT/kernel_platform/" ] && (
     case "${TARGET_KERNEL_VERSION}" in
         6.6)
         KERNEL_VARIANT=perf
+        EXTRA_KERNEL_FLAGS+=' DTBO_TARGET=${DEVICE}'
         ;;
     *)
         KERNEL_VARIANT=gki
