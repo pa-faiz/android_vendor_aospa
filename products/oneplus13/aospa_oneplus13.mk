@@ -26,10 +26,10 @@ PRODUCT_MANUFACTURER := OnePlus
 TARGET_BOOT_ANIMATION_RES := 1440
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    DeviceName=dodge \
-    DeviceProduct=dodge \
-    SystemDevice=dodge \
-    SystemName=dodge
+    DeviceName=OnePlus13 \
+    DeviceProduct=OnePlus13 \
+    SystemDevice=OnePlus13 \
+    SystemName=OnePlus13
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
